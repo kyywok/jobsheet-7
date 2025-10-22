@@ -24,7 +24,7 @@ public class kafeDoWhile04 {
             System.out.print("masukkan jumlah kopi: ");
             kopi = input.nextInt();
             total = (kopi * hargakopi)+(teh * hargateh)+(roti * hargaroti);
-            System.out.println("toal harga: " +total);
+        System.out.println("toal harga: " +total);
 
         } while (true);
 
